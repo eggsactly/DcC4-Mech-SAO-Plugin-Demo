@@ -20,6 +20,19 @@ There is one function in the library, called `query_sao`. Every time it is
 called, it queries the I2C bus for available devices and returns a struct of
 the status of three devices that could be plugged in. 
 
+To use this library in another project, copy Query-SAO.h and Query-SAO.cpp to 
+the the Arduino project directory where your .ino file is located and add this
+code.
+
+```
+#include "Query-SAO.h"
+...
+saoResponse = query_sao();
+Serial.println(sao_return_to_string(saoResponse.SAO0));
+Serial.println(sao_return_to_string(saoResponse.SAO1));
+Serial.println(sao_return_to_string(saoResponse.SAO2));
+```
+
 ## Dependencies
 See this page: [https://learn.adafruit.com/adafruit-attiny817-seesaw/arduino](https://learn.adafruit.com/adafruit-attiny817-seesaw/arduino) 
 for a list of libraries that are needed to be installed to your Arduino 
