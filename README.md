@@ -39,7 +39,8 @@ for a list of libraries that are needed to be installed to your Arduino
 integrated development enviroment (IDE). 
 
 ## Output 
-This is the sample output from running the diagram above and 
+This is the sample output from running the diagram above and programming the
+ESP-32 with DC34-Mech-SAO-Plugin-Demo.ino.
 ```
 Scanning...
 SAO 0: no sao plugged in 0
