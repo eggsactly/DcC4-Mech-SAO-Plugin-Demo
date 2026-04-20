@@ -5,7 +5,7 @@ contains a library, sample code and schematic of a breadboard demonstration to
 validate the concept. 
 
 # Diagram 
-![alt text](https://i.imgur.com/ml7Px0z.png)
+![alt text](https://i.imgur.com/x2RrXyS.png)
 
 In this example Pin 13 pulled to ground sets the device I2C address to `0x4A`. 
 Pin 1 is pulled low so the ID of the device is set to 1. 
