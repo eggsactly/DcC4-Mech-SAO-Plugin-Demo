@@ -15,9 +15,9 @@ typedef enum {
 } query_sao_return_t;
 
 typedef struct {
-    query_sao_return_t SAO0,
-    query_sao_return_t SAO1,
-    query_sao_return_t SAO2
+    query_sao_return_t SAO0;
+    query_sao_return_t SAO1;
+    query_sao_return_t SAO2;
 } query_sao_collection_t;
 
 /**
@@ -26,4 +26,12 @@ typedef struct {
  * in and what type of device they are. 
  */
 query_sao_collection_t query_sao(void);
+
+/**
+ * sao_return_to_string takes a query_sao_return_t enum and returns a null 
+ * terminated string representing the device.
+ * @param returnType enum representing the board ID.
+ * @return null terminated string of a human readable string representing 
+ */
+char * sao_return_to_string(query_sao_return_t returnType);
 
